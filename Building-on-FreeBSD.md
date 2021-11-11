@@ -25,5 +25,3 @@ Disclaimer: you need to get premake5, there are also other premake versions avai
 (If you didn't set GTA_III_RE_DIR env. variable) Revisit the `re3` directory, go to `bin` and find the appropriate `re3` binary you just compiled, and copy it to your game folder with GTA3 inside
 
 * Play the game by running `./re3`
-
-Remember that re3 is an actively developed project which doesn't have a final version, so in case you'd like to get the game updated you have to reproduce the steps above.
