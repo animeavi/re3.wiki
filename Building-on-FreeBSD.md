@@ -19,7 +19,7 @@ Disclaimer: you need to get premake5, there are also other premake versions avai
     * `release_bsd-arm-librw_gl3_glfw-oal`
     * `release_bsd-arm64-librw_gl3_glfw-oal`
 
-*Compile librw and re3 by running `gmake CC=clang CXX=clang++ config=(your configuration goes here)`
+* Compile librw and re3 by running `gmake CC=clang CXX=clang++ config=(your configuration goes here)`
 
 * In case you didn't copy some of the required gamefiles, copy all content from `re3/gamefiles/` to the game root directory
 (If you didn't set GTA_III_RE_DIR env. variable) Revisit the `re3` directory, go to `bin` and find the appropriate `re3` binary you just compiled, and copy it to your game folder with GTA3 inside
